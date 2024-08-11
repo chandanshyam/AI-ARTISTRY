@@ -1,7 +1,4 @@
 import React from "react";
-import pic1 from "../../../images/space.jpg";
-import pic2 from "../../../images/girl.png";
-import pic3 from "../../../images/space2.png";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { stagger, fadeIn, scaleOnHover } from "../../../utils/motion";
@@ -31,9 +28,9 @@ function AboutUs() {
           stroke of genius
         </motion.p>
         <div className="about-us-pics">
-          <AboutUsPic src={pic1} inView={inView} />
-          <AboutUsPic src={pic2} inView={inView} />
-          <AboutUsPic src={pic3} inView={inView} />
+          <AboutUsPic src={"/space.jpg"} inView={inView} />
+          <AboutUsPic src={"/girl.png"} inView={inView} />
+          <AboutUsPic src={"/space2.png"} inView={inView} />
         </div>
       </motion.div>
     </div>

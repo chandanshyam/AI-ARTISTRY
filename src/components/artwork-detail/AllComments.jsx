@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { linkStyles } from "../../utils/formaters";
 import { motion } from "framer-motion";
 import { slideAnimation } from "../../utils/motion";
-import moreIcon from "../../images/more.png";
 import AuthContext from "../../providers/Auth";
 import { deleteComment, editComment } from "../../backend/data";
 import { getUserInfo } from "../../backend/data";
@@ -55,7 +54,7 @@ function AllComments({ comments, artId }) {
                     {currentUser && currentUser.uid === comment.userId ? (
                       <div className="edit-comment-icon">
                         <img
-                          src={moreIcon}
+                          src={"/more.png"}
                           alt=""
                           id="comment-setting"
                           // ref={anchorRef}
