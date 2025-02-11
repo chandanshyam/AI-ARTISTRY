@@ -6,12 +6,6 @@
 
 <br>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](https://opensource.org/licenses/MIT)
-[![GitHub Stars](https://img.shields.io/github/stars/Aya-Jafar/AI-ARTISTRY?style=for-the-badge)](https://github.com/Aya-Jafar/AI-ARTISTRY/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/Aya-Jafar/AI-ARTISTRY?style=for-the-badge)](https://github.com/Aya-Jafar/AI-ARTISTRY/network/members)  
-[![Made With React](https://img.shields.io/badge/Made%20with-React-61DAFB?logo=react&logoColor=white&style=for-the-badge)](https://reactjs.org/)
-[![Backend with Django](https://img.shields.io/badge/Backend-Django-092E20?logo=django&logoColor=white&style=for-the-badge)](https://github.com/Aya-Jafar/Gemini-API)
-[![Powered by Firebase](https://img.shields.io/badge/Powered%20by-Firebase-FFCA28?logo=firebase&logoColor=white&style=for-the-badge)](https://firebase.google.com/)
 
 ---
 
@@ -20,7 +14,7 @@
 ## 🧠 Features
 
 - 🎨 **AI Image Generation** with `stabilityai/stable-diffusion-3.5-large` from [Hugging Face](https://huggingface.co/)
-- 🤖 **Real-time Chatbot with [Gemini](https://ai.google.dev/gemini-api/docs)** for brainstorming [(Backend Repo)](https://github.com/Aya-Jafar/Gemini-API)
+- 🤖 **Real-time Chatbot with [Gemini](https://ai.google.dev/gemini-api/docs)** for brainstorming [(Backend Repo)]
 - 🔐 **[Firebase](https://firebase.google.com/) Authentication** for secure sign-in
 - ☁️ **Cloud Storage** for posts, comments & interactive features with firestore
 - 🧑‍💻 **[Gemini](https://ai.google.dev/gemini-api/docs/text-generation#image-input) Artist Matching** — Get suggestions for similar artistic styles with `gemini-1.5-flash` model
@@ -29,7 +23,7 @@
 
 ## 🖼️ Screenshots
 
-![Generated Art](https://github.com/Aya-Jafar/AI-ARTISTRY/blob/main/result.jpg)
+![Generated Art](https://github.com/chandanshyam/AI-ARTISTRY/blob/main/result.jpg)
 
 
 ## Imagine page
@@ -43,7 +37,7 @@
 1. Clone the repo and navigate to the folder
 
 ```bash
-git clone https://github.com/Aya-Jafar/AI-ARTISTRY.git
+git clone https://github.com/chandanshyam/AI-ARTISTRY.git
 cd AI-ARTISTRY
 ```
 
